@@ -1,0 +1,22 @@
+@font-face{font-family:Lilita;src:url(LilitaOne-Regular.ttf);font-display:swap}
+:root{--ink:#0b0b0d;--bone:#f6f2e7;--rocket:#ff5a1f;--flame:#ffc42e}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:1.125rem/1.6 "Avenir Next","Segoe UI",Roboto,sans-serif}
+h1,h2{font-family:Lilita,Impact,sans-serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.5vw,5.2rem);margin:0}
+h2{font-size:1.9rem;margin:3rem 0 .6rem}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--rocket);text-decoration-thickness:3px;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--rocket);outline-offset:4px}
+main,.foot{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+main{padding-bottom:4rem}
+p,ul{margin:.6rem 0 1rem}
+li{margin:.35rem 0}
+.hero{background:var(--ink) url(hero.png) right center/cover no-repeat;border-bottom:10px solid var(--rocket);min-height:min(34vw,34rem);display:flex;align-items:center;padding:2rem 5vw}
+.hero h1{color:var(--bone);max-width:8ch;-webkit-text-stroke:.22em var(--ink);paint-order:stroke fill}
+.top{background:var(--ink);color:var(--bone);border-bottom:10px solid var(--rocket)}
+.top div{max-width:44rem;margin:0 auto;padding:1.25rem;display:flex;gap:1rem;align-items:center}
+.top a{font:1.4rem Lilita,Impact,sans-serif;text-decoration:none}
+.top img{width:64px;height:64px}
+footer{background:var(--ink);color:var(--bone)}
+.foot{padding-top:1.5rem;padding-bottom:1.5rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem}
+@media(max-width:700px){.hero{background-size:auto 15rem;background-position:88% top;padding:15.5rem 1.25rem 1.5rem}.hero h1{max-width:none}}
