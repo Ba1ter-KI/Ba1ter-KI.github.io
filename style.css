@@ -11,8 +11,8 @@ main,.foot{max-width:44rem;margin:0 auto;padding:0 1.25rem}
 main{padding-bottom:4rem}
 p,ul{margin:.6rem 0 1rem}
 li{margin:.35rem 0}
-.hero{background:var(--ink) url(hero.png) right center/cover no-repeat;border-bottom:10px solid var(--rocket);min-height:min(34vw,34rem);display:flex;align-items:center;padding:2rem 5vw}
-.hero h1{color:var(--bone);max-width:8ch;-webkit-text-stroke:.22em var(--ink);paint-order:stroke fill}
+.hero{background:#f6f1e5 url(hero.png) right center/cover no-repeat;border-bottom:10px solid var(--rocket);min-height:min(34vw,34rem);display:flex;align-items:center;padding:2rem 5vw}
+.hero h1{max-width:8ch}
 .top{background:var(--ink);color:var(--bone);border-bottom:10px solid var(--rocket)}
 .top div{max-width:44rem;margin:0 auto;padding:1.25rem;display:flex;gap:1rem;align-items:center}
 .top a{font:1.4rem Lilita,Impact,sans-serif;text-decoration:none}
